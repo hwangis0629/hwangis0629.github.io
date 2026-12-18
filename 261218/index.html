@@ -127,6 +127,8 @@ a{color:var(--main)}
 #p8 .col{gap:60px}
 #p3 .stack{gap:24px}
 #p3 .mth{padding-top:12px}
+#p3 .mth .mnote{grid-column:1/-1;font-size:24px;line-height:36px;margin:-6px 0 6px;color:#333}
+#p3 .mth svg{width:222px;height:108px}
 
 /* 쪽 이동: 기호만, 테두리 없음 */
 .nav{position:absolute;top:0;width:48px;height:1080px;border:0;padding:0;background:transparent;color:var(--main);font-size:18px;cursor:pointer;z-index:20;display:flex;align-items:center;justify-content:center}
@@ -242,7 +244,8 @@ a{color:var(--main)}
       </div></div>
     </div>
     <div class="cols mth">
-      <h3 class="mh">HZO 스퍼터링 방식 <span class="sn">(3.4.1절)</span></h3>
+      <h3 class="mh">HZO 스퍼터링 방식 <span class="sn">(3.4.1절, Table 1)</span></h3>
+      <p class="mnote">저자는 방식 간 우열을 결론 내리지 않음. 결과 비교는 Table 1의 압력·2P<sub>r</sub>뿐이고, 세라믹 타깃이면 방식과 관계없이 2P<sub>r</sub> ≈ 20–40 µC/cm²로 비슷함. 금속 Hf/Zr 타깃 1건은 2P<sub>r</sub> 5로 낮음.</p>
     <div class="col"><div class="sec">
       <svg width="276" height="132" viewBox="0 0 552 264" aria-label="두 타깃 co-sputtering">
         <rect x="156" y="24" width="240" height="24" fill="#B9B9BB"/><text x="408" y="42" class="s">기판</text>
@@ -254,6 +257,7 @@ a{color:var(--main)}
       <h3>두 타깃 co-sputtering</h3>
       <ul>
         <li>가장 많이 씀. 두 타깃의 power로 Hf:Zr 비를 쉽게 바꿔 반강유전성 Hf<sub>x</sub>Zr<sub>1−x</sub>O<sub>2</sub>도 만듦.</li>
+        <li>세라믹 HfO<sub>2</sub>/ZrO<sub>2</sub>는 0.1–0.5 Pa 저압에서 평탄한 박막. 2P<sub>r</sub> ≈ 20–36.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
@@ -266,6 +270,7 @@ a{color:var(--main)}
       <h3>Hf 타깃 위 Zr 원판</h3>
       <ul>
         <li>Hf 타깃의 race track 위에 Zr 원판을 대칭으로 올리고, 원판 개수로 Hf:Zr 비를 대략 맞춤. 조절이 간단함.</li>
+        <li>Table 1에 이 방식의 결과는 없음.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
@@ -278,6 +283,7 @@ a{color:var(--main)}
       <h3>단일 HZO 타깃</h3>
       <ul>
         <li>Hf:Zr = 1:1 세라믹 타깃(1000–1600 °C 소결, 1600 °C가 적합 <span class="cite">Lee 2021</span>). 박막도 1:1에 가깝고 압력과 power로 미세 조정만 됨.</li>
+        <li>1.33–5 Pa 고압을 씀. 2P<sub>r</sub> ≈ 20–40.</li>
       </ul>
     </div></div>
     </div>
