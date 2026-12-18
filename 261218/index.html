@@ -59,55 +59,26 @@ h3{margin-bottom:12px}
 a{color:var(--main)}
 
 /* 1쪽 */
-#p1 .cols{grid-template-columns:1fr 1fr}
 .toc td{padding:12px 0}
 .toc td:first-child{width:72px;color:var(--note);font-weight:400}
 .toc tr.on td{color:var(--main);font-weight:700}
 .toc tr.on td span{display:block;font-weight:400;color:var(--deep)}
 
 /* 2쪽 */
-.mt th{font-size:24px;line-height:36px;text-align:left;color:var(--main);border-bottom:3px solid var(--main);padding:0 0 6px}
-.mt td{padding:18px 48px 18px 0;vertical-align:top}
-.mt td:last-child{padding-right:0}
-.mt td:first-child{width:216px}
 #p2 .mt{height:100%}
 
 /* 3쪽 */
-#p3 .cols{grid-template-columns:780px 1fr}
 .vs{display:flex;flex-direction:column;gap:36px}
 
 /* 4쪽 */
-#p4 .cols{grid-template-columns:repeat(3,1fr)}
-#p4 svg{display:block;margin-bottom:24px}
-#p4 svg text{font-family:inherit;font-size:24px;fill:var(--ink)}
-#p4 svg text.s{font-size:18px;fill:var(--note)}
 
 /* 5쪽 */
-#p5 .top{display:grid;grid-template-columns:780px 1fr;gap:0 72px;align-items:start}
-#p5 .nums{display:flex;flex-direction:column;gap:24px}
-#p5 .nums .cap{margin-top:0}
-#p5 svg text{font-family:inherit;font-size:24px;fill:var(--ink)}
-#p5 svg text.s{font-size:18px;fill:var(--note)}
-#p5 .bot{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;flex:1}
 
 /* 6쪽 */
-#p6 .cols{grid-template-columns:1104px 1fr}
-.t1 th{font-size:24px;line-height:36px;text-align:left;color:var(--main);border-bottom:3px solid var(--main);padding:0 24px 6px 0;white-space:nowrap}
-.t1 td{padding:12px 24px 12px 0;vertical-align:middle;white-space:nowrap}
-.t1 td:first-child{width:auto;color:var(--ink);font-weight:400}
-.t1 td.r{text-align:right}
-.t1 .bar{display:inline-block;height:12px;background:var(--main);border-radius:0 3px 3px 0;vertical-align:middle;margin-right:12px}
-.t1 .bar.rg{background:linear-gradient(to right,var(--main) 50%,var(--t2) 50%)}
-.t1 tr.warn td{border-bottom:0;padding-bottom:0}
-.t1 tr.wn td{font-size:18px;line-height:24px;color:var(--note);padding:0 0 12px;white-space:normal}
-.t1 .cite{font-size:18px}
-#p6 .t1{height:100%}
 
 /* 7쪽 */
-#p7 .top{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
 
 /* 8쪽 */
-#p8 .cols{grid-template-columns:1fr 1fr}
 
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 .page.on .sec{animation:rise .6s ease-out both}
@@ -119,25 +90,43 @@ a{color:var(--main)}
 .page.on .col:nth-child(3) .sec{animation-delay:.45s}
 #stage.ov .page *{animation:none!important}
 @media (prefers-reduced-motion:reduce){.page *{animation:none!important}}
-#p8 li{font-size:36px;line-height:60px;margin-bottom:30px}
-#p8 h3{font-size:36px;line-height:60px}
 
 .toc .sn{color:var(--note)}
-#p10 .stack>.cols{grid-template-columns:repeat(3,1fr);height:auto;flex:1}
-#p10 .stack>.cols{flex:none}
-#p10 .stack{justify-content:flex-start;gap:48px}
-#p10 li,#p10 h3{font-size:36px;line-height:60px}
-#p12 .cols{grid-template-columns:repeat(3,1fr)}
-#p12 li{font-size:30px;line-height:48px;margin-bottom:24px}
-#p12 h3 .sn{color:var(--note);font-weight:400}
-#p8 h3 .sn{color:var(--note);font-weight:400}
+.sn{color:var(--note);font-weight:400}
+.dn li{font-size:24px;line-height:36px;margin-bottom:12px}
+#p1 .cols,#p5 .cols,#p6 .cols,#p7 .cols,#p8 .cols{grid-template-columns:1fr 1fr}
+#p12 .cols{grid-template-columns:repeat(3,1fr);gap:0 60px}
 #p3 .stack{gap:36px}
 #p3 .cols{height:auto;grid-template-columns:repeat(3,1fr);gap:0 60px}
-#p3 li{font-size:24px;line-height:36px;margin-bottom:12px}
-#p3 h3 .sn{color:var(--note);font-weight:400}
+#p3 .mth{flex:1;border-top:3px solid var(--main);padding-top:18px;grid-template-rows:auto 1fr}
+#p3 .mth .mh{grid-column:1/-1;margin-bottom:12px}
+#p3 .mth .sec{border-top:0;padding-top:0}
 #p3 .mth svg{display:block;margin:0 auto 12px}
-#p3 .mth svg text{font-family:inherit;font-size:24px;fill:var(--ink)}
-#p3 .mth svg text.s{font-size:18px;fill:var(--note)}
+#p3 svg text,#p5 svg text{font-family:inherit;font-size:24px;fill:var(--ink)}
+#p3 svg text.s,#p5 svg text.s{font-size:18px;fill:var(--note)}
+.dop{margin:6px 0 18px}
+.dop .r{display:flex;align-items:center;gap:12px;height:36px}
+.dop .l{width:96px;font-size:24px}
+.dop .b{display:inline-block;height:12px;background:var(--main);border-radius:0 3px 3px 0}
+.dop .b.g{background:linear-gradient(to right,var(--dark) 87%,#B9B9BB 87%)}
+.dop .v{font-size:24px}
+.dop .cite{margin-top:6px;font-size:18px;line-height:24px}
+#p5 svg{display:block;margin-bottom:24px}
+#p6 li,#p8 li{font-size:30px;line-height:48px}
+#p8 li{font-size:36px;line-height:60px}
+#p8 h3{font-size:36px;line-height:60px}
+#p1 .stack>.sec,#p1 .sec.ab{flex:none}
+#p1 .ab li{font-size:36px;line-height:60px;margin-bottom:24px}
+#p5 .col>.sec,#p6 .col>.sec,#p7 .col>.sec,#p8 .col>.sec{flex:none}
+#p12 li{margin-bottom:24px}
+#p3 .mth svg{margin:0 auto 6px}
+#p3 .mth h3{margin-bottom:6px}
+#p6 li,#p7 li{font-size:30px;line-height:48px}
+#p6 h3,#p7 h3{font-size:30px;line-height:48px}
+#p6 .col,#p7 .col{gap:48px}
+#p8 .col{gap:60px}
+#p3 .stack{gap:24px}
+#p3 .mth{padding-top:12px}
 
 /* 쪽 이동: 기호만, 테두리 없음 */
 .nav{position:absolute;top:0;width:48px;height:1080px;border:0;padding:0;background:transparent;color:var(--main);font-size:18px;cursor:pointer;z-index:20;display:flex;align-items:center;justify-content:center}
@@ -171,111 +160,108 @@ a{color:var(--main)}
     <p class="sm">K. Chen, D. Zheng, J. Gao, H. Wang, B. Wang (Hubei University), Adv. Mater. Interfaces 12, 2400367 (2025)</p>
   </div>
 </section>
-
 <section class="page lg" id="p1" data-name="논문 소개">
   <h1 class="head">논문 소개</h1>
-  <div class="body"><div class="cols">
-    <div class="col">
-      <div class="sec">
-        <h3>논문</h3>
-        <ul>
-          <li>Chen et al., Adv. Mater. Interfaces 12, 2400367 (2025), 리뷰, open access</li>
-          <li><a href="https://doi.org/10.1002/admi.202400367">doi.org/10.1002/admi.202400367</a></li>
-          <li>스퍼터링으로 만든 Hf<sub>0.5</sub>Zr<sub>0.5</sub>O<sub>2</sub>(HZO) 강유전체 박막과 메모리를 정리함.</li>
-        </ul>
-      </div>
-
+  <div class="body"><div class="stack">
+    <div class="sec">
+      <h3>논문</h3>
+      <ul>
+        <li>K. Chen, D. Zheng, J. Gao, H. Wang, B. Wang (Hubei University), Adv. Mater. Interfaces 12, 2400367 (2025), 리뷰, open access</li>
+        <li><a href="https://doi.org/10.1002/admi.202400367">doi.org/10.1002/admi.202400367</a></li>
+      </ul>
     </div>
-    <div class="col">
-      <div class="sec">
-        <h3>발표 순서</h3>
-        <table class="toc">
-          <tr><td>3쪽</td><td>배경 <span class="sn">(1장–3.3절)</span></td></tr>
-          <tr><td>4쪽</td><td>스퍼터링의 장점과 방식 <span class="sn">(3.4–3.4.1절)</span></td></tr>
-          <tr><td>5쪽</td><td>증착 온도와 열처리 <span class="sn">(3.4.2절)</span></td></tr>
-          <tr><td>6쪽</td><td>압력과 power <span class="sn">(3.4.3절)</span></td></tr>
-          <tr><td>7쪽</td><td>신뢰성 <span class="sn">(4장)</span></td></tr>
-          <tr><td>8쪽</td><td>정리 <span class="sn">(5장)</span></td></tr>
-        </table>
-      </div>
+    <div class="sec ab">
+      <h3>초록</h3>
+      <ul>
+        <li>2011년 강유전성 HfO<sub>2</sub>가 처음 보고된 뒤 물성과 응용 연구가 빠르게 진행됨. CMOS 공정과 맞고, coercive field가 크며, 아주 얇아도 강유전성이 남아 비휘발성 메모리로 개발 중임. 그중 HZO가 가장 대표적임.</li>
+        <li>스퍼터링은 처리량이 높고 저렴하며 탄소 오염이 없어 HfO<sub>2</sub> 강유전 박막 제작법으로 유망함.</li>
+        <li>이 리뷰는 스퍼터 HZO 박막의 제작 방법, 작동 원리, 최적화 전략을 중심으로 정리하고, 메모리 신뢰성의 영향 요인·기구·해결책을 소개함. HZO 박막과 메모리의 설계·최적화에 기초를 제공하는 것이 목적임.</li>
+      </ul>
     </div>
   </div></div>
 </section>
-
-<section class="page" id="p12" data-name="배경">
+<section class="page dn" id="p12" data-name="배경">
   <h1 class="head">배경</h1>
   <div class="body"><div class="cols">
     <div class="col"><div class="sec">
       <h3>서론 <span class="sn">(1장)</span></h3>
       <ul>
-        <li>PZT는 65 nm 아래에서 강유전상이 사라지고 3D 구조·CMOS 공정에 맞추기 어려움. 납과 oxygen vacancy 문제도 있음.</li>
-        <li>HfO<sub>2</sub> 계열은 10 nm에서도 분극이 남음(2011 Si:HfO<sub>2</sub> 첫 보고).</li>
-        <li>doping 원소 중 Zr이 가장 유망함(Zr 30–70%, 300 °C).</li>
-        <li>스퍼터링은 원소 선택이 넓고 탄소 오염이 없어 주목받음.</li>
+        <li>PZT FeRAM은 130 nm node에서 멈춤. 65 nm 아래로 얇아지면 강유전상이 사라지고, 다성분이라 3D 구조 증착과 CMOS 집적이 어려움. oxygen vacancy가 쉽게 생기고 납을 씀.</li>
+        <li>2011년 Si:HfO<sub>2</sub>에서 강유전성이 처음 보고됨. 강유전성은 준안정한 o-phase에서 나옴.</li>
+        <li>La, Y, Gd, Al, Zr 등 doping 원소 중 Zr이 가장 유망함. 조성 범위가 넓고(Zr 30–70%) 열처리 온도가 낮음(300 °C).</li>
+        <li>이 리뷰가 스퍼터링에 주목하는 이유: doping 원소 선택이 넓고, 탄소 오염이 없고, 비평형 공정이라 o-phase 안정화에 유리함.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
       <h3>강유전체 메모리 <span class="sn">(2장)</span></h3>
       <ul>
-        <li>FeRAM: 1T-1C, DRAM capacitor의 유전층을 강유전체로 바꿈.</li>
-        <li>FeFET: gate stack 강유전층의 분극으로 문턱 전압을 바꿈.</li>
-        <li>FTJ: 얇은 강유전층의 분극이 tunneling 장벽 높이를 바꿈.</li>
-        <li>스퍼터링은 입자 충격과 3D 부적합으로 FEOL에는 맞지 않고, BEOL capacitor에서 ALD 대안이 됨.</li>
+        <li>스퍼터링은 입자 충격과 3D 공정 부적합 때문에 FEOL gate stack에는 맞지 않음. 대신 BEOL capacitor에서는 처리량이 높아 ALD 대안이 됨. 그래서 스퍼터 연구는 FeRAM capacitor에 몰려 있음.</li>
+        <li>FeRAM: 전부 스퍼터로 만든 TiN/HZO/TiN에서 power, ZrO<sub>2</sub> 농도, 열처리 온도가 상과 P<sub>r</sub>을 정하고, 저온 장시간 열처리로 o-phase를 얻음. <span class="cite">Wang 2022, pss RRL</span> doping과 계면 조절로 2P<sub>r</sub> ≈ 43.4 µC/cm². <span class="cite">Bouaziz 2019</span></li>
+        <li>FeFET: 스퍼터 HZO로 MFMIS·MFIS를 만들어 저장에는 자발분극 크기가 중요함을 보임 <span class="cite">Migita 2019</span>. 1 nm에서도 강유전성이 남아 스퍼터 HfO<sub>2</sub>가 미세화에 적합하다고 봄.</li>
+        <li>FTJ: 약 3 nm 스퍼터 Y:HfO<sub>2</sub>에서 FTJ 효과를 처음 관찰함 <span class="cite">Tian 2017</span>. oxygen vacancy가 줄면 memory window가 커짐 <span class="cite">Han 2023</span>.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
       <h3>HZO 박막 증착 방법 <span class="sn">(3.1–3.3절)</span></h3>
       <ul>
-        <li>ALD: 3D에 고르게 덮이나 precursor 없는 원소는 못 넣고 탄소 오염이 있음.</li>
-        <li>CSD(sol-gel): 조성이 자유로우나 15 nm 이하가 어려움.</li>
-        <li>PLD: 조성 제어가 쉬워 주로 강유전성 기원 연구에 씀.</li>
-        <li>스퍼터링: 상온 증착, 탄소 오염 없음, 저렴. power와 압력에 매우 예민함.</li>
+        <li>강유전성은 doping, 열처리, 응력, 계면, 두께에 좌우됨. 비정질 박막 위에 상부 전극을 증착한 뒤 열처리하면 가열 중 t-phase로 결정화되고 냉각 중 o-phase가 됨.</li>
+        <li>ALD: 대부분의 HZO 연구가 씀. 3D 구조에도 두께가 균일하게 증착되나, precursor가 없는 원소는 doping할 수 없고 탄소가 남음.</li>
+        <li>CSD(sol-gel): 조성을 자유롭게 바꿔 doping 효과를 빨리 볼 수 있으나 15 nm 이하 박막이 어려움.</li>
+        <li>PLD: epitaxial 성장이 되어 주로 강유전성 기원 연구에 씀.</li>
+        <li>스퍼터링: 상온 증착, 탄소 오염 없음, 저렴함. 대신 강유전성이 power와 압력에 매우 예민함.</li>
       </ul>
     </div></div>
   </div></div>
 </section>
-<section class="page" id="p3" data-name="스퍼터링의 장점과 방식">
+<section class="page dn" id="p3" data-name="스퍼터링의 장점과 방식">
   <h1 class="head">스퍼터링의 장점과 방식</h1>
   <div class="body"><div class="stack">
-    <div class="cols adv">
+    <div class="cols">
       <div class="col"><div class="sec">
-        <h3>비평형 공정 <span class="sn">(3.4절)</span></h3>
+        <h3>doping 농도 <span class="sn">(3.4절)</span></h3>
+        <div class="dop">
+          <div class="r"><span class="l">스퍼터링</span><span class="b" style="width:72px"></span><span class="v">0.9–1.9 mol%</span></div>
+          <div class="r"><span class="l">ALD</span><span class="b g" style="width:288px"></span><span class="v">7–8 mol%</span></div>
+          <p class="cite">Y:HfO<sub>2</sub>에서 강유전성이 나오는 Y 농도. Olsen 2012, Tashiro 2021</p>
+        </div>
         <ul>
-          <li>Y doping 0.9–1.9 mol%에서 강유전성이 나옴(ALD는 7–8 mol%). <span class="cite">Olsen 2012, Tashiro 2021</span></li>
-          <li>결함이 많아 준안정한 o-phase가 안정화되는 것으로 봄. HZO에서도 같은 현상이 보고됨. <span class="cite">Luo 2019, Materano 2020</span></li>
+          <li>HZO에서도 같은 현상이 보고됨 <span class="cite">Luo 2019, Materano 2020</span>. 결함이 많은 비평형 공정이라 준안정한 o-phase가 안정화되는 것으로 봄.</li>
         </ul>
       </div></div>
       <div class="col"><div class="sec">
         <h3>원소 선택 폭</h3>
         <ul>
-          <li>타깃만 있으면 되므로 ALD에서 못 해 본 원소도 doping할 수 있음.</li>
-          <li>Zr은 비율이 높아져도 분극이 크게 줄지 않아 조성 여유가 큼.</li>
+          <li>타깃만 있으면 되므로 ALD에서 precursor가 없어 못 해 본 원소도 넣을 수 있음. doping 연구 대부분이 스퍼터로 이뤄짐.</li>
+          <li>Zr은 다른 원소와 달리 비율이 높아도 분극이 유지되어 셋째 원소를 더할 여유가 있음. <span class="cite">Shibayama 2018</span></li>
+          <li>HZO에 La를 더하면 coercive field와 누설전류가 줄어 endurance가 좋아짐. <span class="cite">Chernikova 2018</span></li>
         </ul>
       </div></div>
       <div class="col"><div class="sec">
         <h3>공정</h3>
         <ul>
-          <li>MFM 전체를 진공을 깨지 않고 한 장비에서 연속으로 올려, 계면이 공기에 오염되지 않음.</li>
+          <li>상온 증착, 탄소 오염 없음, 빠른 증착 속도로 양산에 유리함.</li>
+          <li>MFM 전체를 진공을 깨지 않고 한 장비에서 연속 증착하므로 계면이 공기에 오염되지 않음.</li>
+          <li>대신 o-phase를 얻는 power와 압력 범위가 좁아 조건 잡기가 어려움.</li>
         </ul>
       </div></div>
     </div>
     <div class="cols mth">
+      <h3 class="mh">HZO 스퍼터링 방식 <span class="sn">(3.4.1절)</span></h3>
     <div class="col"><div class="sec">
-      <svg width="414" height="198" viewBox="0 0 552 264" aria-label="두 타깃 co-sputtering">
+      <svg width="276" height="132" viewBox="0 0 552 264" aria-label="두 타깃 co-sputtering">
         <rect x="156" y="24" width="240" height="24" fill="#B9B9BB"/><text x="408" y="42" class="s">기판</text>
         <g transform="rotate(-24 120 168)"><rect x="48" y="156" width="144" height="24" fill="#3F3D42"/></g>
         <g transform="rotate(24 432 168)"><rect x="360" y="156" width="144" height="24" fill="#3F3D42"/></g>
         <text x="120" y="240" text-anchor="middle">HfO₂</text><text x="432" y="240" text-anchor="middle">ZrO₂</text>
         <g stroke="#014C86" stroke-width="3" stroke-dasharray="6 6"><line x1="144" y1="144" x2="240" y2="60"/><line x1="408" y1="144" x2="312" y2="60"/></g>
       </svg>
-      <h3>두 타깃 co-sputtering <span class="sn">(3.4.1절)</span></h3>
+      <h3>두 타깃 co-sputtering</h3>
       <ul>
-        <li>가장 많이 씀. 산화물 세라믹 타깃이나 금속 타깃(이때는 O₂를 반응 가스로 넣음)을 씀.</li>
-        <li>두 타깃의 power로 Hf:Zr 비를 쉽게 바꿈. 그래서 반강유전성 Hf<sub>x</sub>Zr<sub>1−x</sub>O<sub>2</sub>도 만듦.</li>
+        <li>가장 많이 씀. 두 타깃의 power로 Hf:Zr 비를 쉽게 바꿔 반강유전성 Hf<sub>x</sub>Zr<sub>1−x</sub>O<sub>2</sub>도 만듦. 금속 타깃이면 O₂를 반응 가스로 넣음.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
-      <svg width="414" height="198" viewBox="0 0 552 264" aria-label="Hf 타깃 위 Zr 원판">
+      <svg width="276" height="132" viewBox="0 0 552 264" aria-label="Hf 타깃 위 Zr 원판">
         <circle cx="276" cy="132" r="120" fill="#3F3D42"/>
         <circle cx="276" cy="132" r="72" fill="none" stroke="#89ADDB" stroke-width="18"/>
         <g fill="#D6E2F2"><circle cx="348" cy="132" r="15"/><circle cx="204" cy="132" r="15"/><circle cx="276" cy="60" r="15"/><circle cx="276" cy="204" r="15"/></g>
@@ -283,12 +269,11 @@ a{color:var(--main)}
       </svg>
       <h3>Hf 타깃 위 Zr 원판</h3>
       <ul>
-        <li>Hf 타깃의 race track 위에 Zr 원판을 대칭으로 올림.</li>
-        <li>원판 개수로 Hf:Zr 비를 대략 맞춤. 조절이 간단함.</li>
+        <li>Hf 타깃의 race track 위에 Zr 원판을 대칭으로 올리고, 원판 개수로 Hf:Zr 비를 대략 맞춤. 조절이 간단함.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec">
-      <svg width="414" height="198" viewBox="0 0 552 264" aria-label="단일 HZO 타깃">
+      <svg width="276" height="132" viewBox="0 0 552 264" aria-label="단일 HZO 타깃">
         <rect x="156" y="24" width="240" height="24" fill="#B9B9BB"/><text x="408" y="42" class="s">기판</text>
         <rect x="186" y="192" width="180" height="24" fill="#3F3D42"/>
         <text x="276" y="258" text-anchor="middle">Hf<tspan font-size="18" dy="6">0.5</tspan><tspan dy="-6">Zr</tspan><tspan font-size="18" dy="6">0.5</tspan><tspan dy="-6">O</tspan><tspan font-size="18" dy="6">2</tspan></text>
@@ -296,18 +281,16 @@ a{color:var(--main)}
       </svg>
       <h3>단일 HZO 타깃</h3>
       <ul>
-        <li>Hf:Zr = 1:1 세라믹 타깃. 고상반응과 볼밀링 뒤 1000–1600 °C에서 구움(1600 °C가 가장 적합). <span class="cite">Lee 2021</span></li>
-        <li>박막 조성이 1:1에 가깝게 나옴. 압력과 power로 미세 조정만 가능함.</li>
+        <li>Hf:Zr = 1:1 세라믹 타깃(1000–1600 °C 소결, 1600 °C가 적합 <span class="cite">Lee 2021</span>). 박막도 1:1에 가깝고 압력과 power로 미세 조정만 됨.</li>
       </ul>
     </div></div>
     </div>
   </div></div>
 </section>
-
 <section class="page lg" id="p5" data-name="증착 온도와 열처리">
   <h1 class="head">증착 온도와 열처리</h1>
-  <div class="body"><div class="stack">
-    <div class="top">
+  <div class="body"><div class="cols">
+    <div class="col">
       <svg width="780" height="312" viewBox="0 0 780 312" aria-label="RTA 중 상 변화">
         <line x1="36" y1="276" x2="768" y2="276" stroke="#939396" stroke-width="2"/>
         <line x1="36" y1="276" x2="36" y2="12" stroke="#939396" stroke-width="2"/>
@@ -317,106 +300,133 @@ a{color:var(--main)}
         <text x="324" y="54" text-anchor="middle">t-phase로 결정화</text>
         <text x="600" y="120">냉각 중 o-phase</text>
       </svg>
-      <div class="sec nums"><div><div class="big">600–900<small>°C</small></div><p class="cap">스퍼터 박막의 o-phase 열처리 (ALD보다 높음)</p></div>
-      <div><div class="big gray">≤ 400<small>°C</small></div><p class="cap">BEOL 요구 <span class="cite">Wang 2022, ACS AEM</span></p></div></div>
+      <div class="sec">
+        <h3>열처리 온도가 ALD보다 높음</h3>
+        <ul>
+          <li>스퍼터는 상온 증착이 되지만, o-phase를 얻는 후열처리는 대부분 600–900 °C로 ALD보다 높음.</li>
+          <li>ALD(250–300 °C)는 원치 않는 탄소와 보조 물질이 적어 결정화 온도를 낮추기 쉽다고 설명함.</li>
+          <li>BEOL은 400 °C 이하를 요구하므로 0–400 °C 공정의 효과를 따질 필요가 있음. <span class="cite">Wang 2022, ACS AEM</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="bot">
+    <div class="col">
       <div class="sec">
         <h3>열처리 온도와 시간</h3>
         <ul>
-          <li>flash lamp로 온도를 올리면 o/t-phase 피크와 강유전성이 커짐. 대신 BEOL 온도를 넘음.</li>
-          <li>낮은 온도로 오래 하면 o/t-phase 피크는 커지지만 반강유전성이 나옴(t-phase 영향으로 봄). <span class="cite">Migita 2019</span></li>
+          <li>flash lamp 열처리는 온도를 올릴수록 o/t-phase 피크와 강유전성이 커짐. 그러나 BEOL 온도를 넘음.</li>
+          <li>저온 장시간 열처리도 o/t-phase 피크는 커지지만 반강유전성이 나옴. t-phase의 영향으로 봄. <span class="cite">Migita 2019</span></li>
         </ul>
       </div>
       <div class="sec">
-        <h3>증착 중 가열</h3>
+        <h3>증착 중 기판 가열</h3>
         <ul>
-          <li>후열처리 온도를 올리면 누설전류가 크게 늚. 증착 중 기판을 적당히 가열하면 오히려 줄어듦(진공 속 가열로 결함 감소 추정).</li>
-          <li>기판 200 °C 증착으로 상유전성이던 Y:HfO₂에서 강유전성을 얻음. <span class="cite">Zhao 2019</span></li>
+          <li>후열처리 온도를 올리면 MFM 누설전류가 크게 늘어남. 반대로 증착 중 기판을 적당히 가열하면 누설전류가 줄어듦. 고진공 속 가열로 결함이 줄기 때문으로 봄.</li>
+          <li>기판 200 °C 증착으로 상유전성이던 Y:HfO<sub>2</sub>에서 강유전성을 얻음. <span class="cite">Zhao 2019</span></li>
         </ul>
       </div>
     </div>
   </div></div>
 </section>
-
-<section class="page" id="p6" data-name="압력과 power">
+<section class="page lg" id="p6" data-name="압력과 power">
   <h1 class="head">압력과 power</h1>
   <div class="body"><div class="cols">
     <div class="col">
-      <table class="t1">
-        <tr><th>타깃</th><th>압력 (Pa)</th><th>power (W)</th><th>2P<sub>r</sub> (µC/cm²)</th><th>출처</th></tr>
-        <tr><td>HZO</td><td>1.33</td><td>200</td><td><span class="bar rg" style="width:240px"></span>20–40</td><td><span class="cite">Fan 2016</span></td></tr>
-        <tr><td>HZO</td><td>5</td><td>100</td><td><span class="bar" style="width:126px"></span>21</td><td><span class="cite">Bouaziz 2019</span></td></tr>
-        <tr><td>HZO</td><td>–</td><td>100</td><td><span class="bar" style="width:150px"></span>24.8</td><td><span class="cite">Ryu 2020</span></td></tr>
-        <tr><td>HfO₂, ZrO₂</td><td>–</td><td>60, 120</td><td><span class="bar" style="width:120px"></span>≈20</td><td><span class="cite">Luo 2019</span></td></tr>
-        <tr><td>HfO₂, ZrO₂</td><td>0.5</td><td>150, 86</td><td><span class="bar" style="width:216px"></span>36</td><td><span class="cite">Wang 2022, pss RRL</span></td></tr>
-        <tr><td>HfO₂, ZrO₂</td><td>0.13</td><td>120, 190</td><td><span class="bar" style="width:120px"></span>20</td><td><span class="cite">Lee 2017</span></td></tr>
-        <tr><td>Hf, Zr 금속</td><td>5</td><td>100</td><td><span class="bar" style="width:30px"></span>5</td><td><span class="cite">Bouaziz 2019</span></td></tr>
-      </table>
-    </div>
-    <div class="col">
       <div class="sec">
-        <h3>압력</h3>
+        <h3>작업 압력</h3>
         <ul>
-          <li>co-sputtering은 0.1–0.5 Pa로 낮고, 단일 HZO 타깃은 훨씬 높은 압력을 씀.</li>
-          <li>이유를 체계적으로 밝힌 연구는 없음. 저자들은 단일 타깃을 낮은 압력에서 쓰면 박막이 거칠어지기 때문으로 추정함.</li>
+          <li>금속 타깃은 Ar을 스퍼터 가스, O<sub>2</sub>를 반응 가스로 넣음. 보통 Ar:O<sub>2</sub> = 5:1이고 작업 압력은 두 기체 압력의 합임.</li>
+          <li>HfO<sub>2</sub>·ZrO<sub>2</sub> 세라믹 타깃 co-sputtering은 0.1–0.5 Pa의 낮은 압력을 씀. 낮은 압력에서 평탄한 박막이 나옴.</li>
+          <li>단일 HZO 타깃은 훨씬 높은 압력을 씀.</li>
         </ul>
       </div>
       <div class="sec">
         <h3>power</h3>
         <ul>
-          <li>방식과 관계없이 대부분 100–150 W를 씀.</li>
-          <li>압력이 박막 성장과 o-phase 비율을 좌우하고, power는 미세 조정 역할임.</li>
+          <li>방식과 관계없이 대부분 100–150 W를 씀. HZO 강유전성은 power에 비교적 둔감하다는 뜻임.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="sec">
+        <h3>단일 타깃이 높은 압력을 쓰는 이유</h3>
+        <ul>
+          <li>체계적으로 밝힌 연구는 없음. 저자들은 낮은 압력에서 증착한 박막의 거칠기가 나빠 소자 성능이 급락하기 때문으로 추정함.</li>
+          <li>다른 산화물에서도 2.6 Pa 고압 스퍼터로 표면 결함이 적은 박막이 보고됨.</li>
+        </ul>
+      </div>
+      <div class="sec">
+        <h3>무엇이 더 중요한가</h3>
+        <ul>
+          <li>작업 압력이 박막 성장과 형상을 크게 바꿈. 알맞은 압력에서 증착하면 열처리 뒤 o-phase 비율이 높고 P<sub>r</sub>이 큼.</li>
+          <li>power는 미세 조정 역할임. 알맞게 맞추면 강유전성이 조금 더 좋아짐.</li>
         </ul>
       </div>
     </div>
   </div></div>
 </section>
-
 <section class="page lg" id="p7" data-name="신뢰성">
   <h1 class="head">신뢰성</h1>
-  <div class="body"><div class="stack">
-    <div class="top">
-      <div class="sec"><div class="big">10<sup>10</sup><small>cycle</small></div><p class="cap">rhombohedral phase 스퍼터 HZO <span class="cite">Wang 2023</span></p></div>
-      <div class="sec"><div class="big">10<sup>7</sup><small>cycle</small></div><p class="cap">WOx 전극, 400 °C 1 h 열처리 <span class="cite">Wang 2022, ACS AEM</span></p></div>
+  <div class="body"><div class="cols">
+    <div class="col">
+      <div class="sec">
+        <h3>fatigue <span class="sn">(4.1–4.2절)</span></h3>
+        <ul>
+          <li>cycle이 쌓이면 P<sub>r</sub>이 줄고 누설전류가 늘어 memory window가 닫힘. 구동 전기장이 낮을수록(1.8 → 0.8 MV/cm), 주파수가 낮을수록(0.91 → 0.11 MHz) 더 빨리 열화됨. <span class="cite">Huang 2017</span></li>
+          <li>원인은 결정립계와 전극 계면의 oxygen vacancy와 그곳에 갇힌 전하임. 전하가 전기장 분포를 바꿔 domain을 고정함.</li>
+          <li>스퍼터 박막은 ALD보다 oxygen vacancy가 많아 안정성이 더 나쁠 수 있음.</li>
+        </ul>
+      </div>
     </div>
-    <div class="sec">
-      <h3>fatigue 원인</h3>
-      <ul>
-        <li>cycle이 쌓이면 P<sub>r</sub>이 줄고 누설전류가 늘어 memory window가 닫힘. 결정립계와 전극 계면의 oxygen vacancy와 갇힌 전하가 주원인임.</li>
-        <li>스퍼터 박막은 ALD보다 oxygen vacancy가 많아 안정성이 더 나쁠 수 있음.</li>
-      </ul>
-    </div>
-    <div class="sec">
-      <h3>대책</h3>
-      <ul>
-        <li>증착 중 O₂로 산소를 보충하거나 열처리 온도를 낮춤.</li>
-        <li>전극을 바꿈. TiN은 HZO의 산소를 빼앗아 계면에 dead layer를 만듦. WOx 전극은 열처리 중 산소를 HZO로 넘겨 vacancy를 채움.</li>
-        <li>반강유전성 ZrO<sub>2</sub>로 내부 bias를 만들거나, 우선 배향과 o-phase 비율을 높이는 방법도 제안됨.</li>
-      </ul>
+    <div class="col">
+      <div class="sec">
+        <h3>대책 <span class="sn">(4.3절)</span></h3>
+        <ul>
+          <li>증착 중 O<sub>2</sub>로 산소를 보충하거나 열처리 온도를 낮춤.</li>
+          <li>TiN은 HZO의 산소를 빼앗아 계면에 dead layer를 만듦. 전극을 바꾸면 fatigue가 줄어듦.</li>
+          <li>반강유전성 ZrO<sub>2</sub>와 일함수가 다른 전극으로 내부 bias를 만들거나, 우선 배향과 o-phase 비율을 높임.</li>
+        </ul>
+      </div>
+      <div class="sec">
+        <h3>스퍼터 HZO의 endurance</h3>
+        <ul>
+          <li>rhombohedral phase 스퍼터 HZO가 10<sup>10</sup> cycle을 견딤. <span class="cite">Wang 2023</span></li>
+          <li>WOx 전극으로 400 °C 1 h 열처리한 박막이 10<sup>7</sup> cycle을 견딤. 열처리 중 WOx의 산소가 HZO로 확산해 vacancy를 채운 것으로 봄. <span class="cite">Wang 2022, ACS AEM</span></li>
+        </ul>
+      </div>
     </div>
   </div></div>
 </section>
-
 <section class="page lg" id="p8" data-name="정리">
   <h1 class="head">정리</h1>
   <div class="body"><div class="cols">
     <div class="col">
       <div class="sec">
-        <h3>스퍼터링으로 HZO 강유전성은 나옴</h3>
+        <h3>스퍼터링을 쓰는 이유</h3>
         <ul>
-          <li>단일 HZO 타깃으로도 2P<sub>r</sub> 20–40 µC/cm²가 보고됨.</li>
-          <li>대신 압력과 power 조건이 맞아야 하고, 열처리가 600–900 °C로 ALD보다 높음.</li>
-          <li>oxygen vacancy가 많아 신뢰성은 ALD보다 나쁠 수 있음.</li>
+          <li>doping 원소 선택이 넓고 탄소 오염이 없음. 비평형 공정이라 적은 doping으로도 o-phase가 안정화됨. 증착이 빨라 양산에 유리함.</li>
+        </ul>
+      </div>
+      <div class="sec">
+        <h3>조건</h3>
+        <ul>
+          <li>co-sputtering은 0.1–0.5 Pa, 단일 HZO 타깃은 더 높은 압력. power는 대부분 100–150 W이고 압력이 더 중요함.</li>
+          <li>후열처리는 600–900 °C로 ALD보다 높아 BEOL(400 °C 이하)과 거리가 있음.</li>
         </ul>
       </div>
     </div>
     <div class="col">
       <div class="sec">
+        <h3>과제와 대책</h3>
+        <ul>
+          <li>oxygen vacancy가 많아 fatigue에 약함. O<sub>2</sub> 보충, 저온 열처리, 전극 변경(WOx), 배향 제어로 개선함.</li>
+          <li>400 °C 열처리로 10<sup>7</sup> cycle을 견딘 결과가 있어 BEOL 적용 가능성을 보임.</li>
+        </ul>
+      </div>
+      <div class="sec">
         <h3>저자 결론 <span class="sn">(5장)</span></h3>
         <ul>
-          <li>HZO 메모리 구조와 박막 제작법을 정리하고, 제작법이 박막과 소자 성능에 주는 영향을 분석함. 그중 마그네트론 스퍼터링을 중점으로 다룸.</li>
-          <li>신뢰성에 영향을 주는 요인과 기구, 현재의 대책을 소개함.</li>
+          <li>HZO 메모리 구조와 박막 제작법을 정리하고, 그중 마그네트론 스퍼터링을 중점으로 다룸.</li>
+          <li>고성능 스퍼터 HZO 박막과 신뢰성 있는 메모리를 만드는 데 참고 자료를 제공함.</li>
         </ul>
       </div>
     </div>
