@@ -90,6 +90,54 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
 #p8 table{width:auto;margin:6px 0 18px}
 #p8 td{font-size:30px;line-height:48px;padding:6px 72px 6px 0}
 #p8 ul.after{margin-top:12px}
+#p8 table.rank{border-collapse:collapse;width:auto;margin:12px 0 18px}
+#p8 .rank td{font-size:30px;line-height:48px;padding:6px 24px;border:1px solid var(--rule);text-align:center;min-width:180px}
+#p8 .rank td:first-child{text-align:left;min-width:0;background:#F3F5F8}
+#p8 .rank td.op{min-width:0;padding:6px 12px;color:var(--note)}
+/* 흰 바탕 기준 세로 가운데 */
+.body{display:flex;flex-direction:column;justify-content:center}
+.body>.cols,.body>.stack{height:auto;flex:0 1 auto;min-height:0}
+.body>.cols{align-items:start}
+.body{top:228px;bottom:60px}
+#p2 .body{justify-content:flex-start}
+#p3 .body>.cols{align-items:stretch}
+#p3 .col:last-child{justify-content:space-between}
+#p3 .body>.cols{height:100%}
+#p3 .col:first-child{justify-content:center}
+#p3 .cols{grid-template-columns:1104px 1fr;gap:0 60px}
+#p1 .body{justify-content:flex-start}
+#p8 table.rank{margin-left:auto;margin-right:auto}
+#p4 figure img{height:240px;object-fit:contain;object-position:left top}
+#p4 figcaption{white-space:nowrap}
+#p3 .col:last-child{display:grid;grid-template-rows:1fr auto 1fr;gap:0}
+#p3 .col:last-child>.sec:first-child{align-self:start}
+#p3 .col:last-child>.sec:last-child{align-self:end}
+#p3 .col:last-child>.sec:last-child{align-self:start;margin-top:116px}
+/* 결론 글씨를 본문과 같게 */
+#p8 li{font-size:24px;line-height:36px;margin-bottom:18px}
+#p8 .rank td{font-size:24px;line-height:36px;padding:6px 24px;min-width:144px}
+#p8 .rank td:first-child{min-width:0}
+#p8 .rank td.op{min-width:0;padding:6px 12px}
+#p8 .body{justify-content:flex-start}
+#p7 .col:last-child{gap:72px}
+#p7 li{margin-bottom:24px}
+#p6 .col:last-child{gap:72px}
+#p6 li{margin-bottom:24px}
+/* 문단 사이 72, 소제목 아래 24 > 항목 사이 12 */
+#p5 .col:last-child,#p6 .col:last-child,#p7 .col:last-child{gap:72px}
+#p5 h3,#p6 h3,#p7 h3{margin-bottom:24px}
+#p5 li,#p6 li,#p7 li{margin-bottom:12px}
+/* 서론 세로로 늘림: 소제목 아래 > 항목 사이 */
+#p2 h3{margin-bottom:48px}
+#p2 li{line-height:42px;margin-bottom:36px}
+#p2 h3{margin-bottom:84px}
+#p2 li{line-height:48px;margin-bottom:60px}
+#p2 h3{margin-bottom:102px}
+#p2 li{margin-bottom:84px}
+#p2 h3{margin-bottom:48px}
+#p2 li{line-height:42px;margin-bottom:36px}
+#p2 h3{margin-bottom:66px}
+#p2 li{line-height:48px;margin-bottom:54px}
 
 /* 쪽 이동: 기호만, 테두리 없음 */
 .nav{position:absolute;top:0;width:48px;height:1080px;border:0;padding:0;background:transparent;color:var(--main);font-size:18px;cursor:pointer;z-index:20;display:flex;align-items:center;justify-content:center}
@@ -132,7 +180,7 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <h3>논문</h3>
       <ul class="lg">
         <li>Pulse program for improving learning accuracy and reducing programming energy consumption of ferroelectric synaptic transistor</li>
-        <li>J. Y. Lee, C. J. Kim, M. Ku, T. H. Kim, T. Noh, S. W. Lee, Y. Shin, J.-H. Ahn, B. S. Kang (Hanyang University), Curr. Appl. Phys. 67, 93–100 (2024)</li>
+        <li>J. Y. Lee, C. J. Kim, M. Ku, T. H. Kim, T. Noh, S. W. Lee, Y. Shin, J.-H. Ahn, B. S. Kang (Hanyang University),<br>Curr. Appl. Phys. 67, 93–100 (2024)</li>
       </ul>
     </div>
     <div class="sec ab" style="--i:1">
@@ -140,7 +188,7 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <ul>
         <li>Neuromorphic computing의 학습 정확도는 weight update의 dynamic range와 linearity가 좌우함.</li>
         <li>강유전 synaptic transistor는 인가 전압으로 weight update를 조절하므로 pulse train 최적화가 필요함.</li>
-        <li>Pulse program별 conductance, 학습 정확도, programming energy를 비교하고 L-ISPP(logarithmic incremental step pulse program)를 제안함.</li>
+        <li>Pulse program별 conductance, 학습 정확도, programming energy를 비교하고 L-ISPP를 제안함.</li>
       </ul>
     </div>
   </div></div>
@@ -151,20 +199,20 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
     <div class="col"><div class="sec" style="--i:0">
       <h3>강유전 synapse 소자</h3>
       <ul>
-        <li>von Neumann 구조는 처리와 memory가 분리되어 병목과 energy 증가가 생김. Neuromorphic computing은 둘을 한 소자에서 병렬 처리함.</li>
-        <li>강유전체는 빠른 분극 switching, 에너지 효율, CMOS 호환성으로 주목받음. 2011년 Si:HfO<sub>2</sub> 강유전성 발견으로 FeRAM의 한계를 넘음.</li>
-        <li>2-terminal 소자는 집적도가 높지만 제어성이 낮고, FeFET 같은 3-terminal 소자는 공정이 복잡하지만 제어성이 높음.</li>
-        <li>FeFET는 channel 위 gate 쪽에 강유전체를 쌓은 구조임.</li>
+        <li>Neuromorphic computing은 처리와 memory를 한 소자에 합쳐 병목을 줄임.</li>
+        <li>강유전체는 빠른 switching, 에너지 효율, CMOS 호환성이 장점임.<br>2011년 HfO<sub>2</sub> 강유전성이 발견됨.</li>
+        <li>2-terminal은 집적도, FeFET 같은 3-terminal은 제어성이 장점임.</li>
+        <li>FeFET는 channel 위 gate 쪽에 강유전체를 쌓음.</li>
       </ul>
     </div></div>
     <div class="col"><div class="sec" style="--i:1">
       <h3>이 논문이 다루는 세 특성</h3>
       <ul>
-        <li>Synapse 특성 가운데 강유전체 인가 전압으로 조절되는 dynamic range, linearity, programming energy를 다룸.</li>
-        <li>Dynamic range는 conductance 최댓값과 최솟값의 비로, 클수록 weight 범위와 상태 수가 늘어 정확도가 오름.</li>
-        <li>Programming energy는 $E = V \times I \times t$ (식 1)로 계산하며, 목표는 생물 synapse 수준인 1–10 fJ임.</li>
-        <li>Linearity가 좋아야 weight를 정확히 쓸 수 있고, 이를 위해 switching되는 domain 비율을 조절해야 함.</li>
-        <li>IPP는 높이 고정, ISPP는 일정량씩 높이는 pulse임. 각 특성이 정확도와 energy에 주는 영향은 분석되지 않음.</li>
+        <li>인가 전압으로 조절되는 dynamic range, linearity, programming energy를 다룸.</li>
+        <li>Dynamic range(G<sub>max</sub>/G<sub>min</sub>)가 클수록 정확도가 오름.</li>
+        <li>Programming energy는 $E = V \times I \times t$ (식 1), 목표는 1–10 fJ임.</li>
+        <li>Linearity는 switching되는 domain 비율을 조절해야 좋아짐.</li>
+        <li>IPP(고정)와 ISPP(증가)에서 각 특성이 정확도와 energy에 주는 영향은 분석되지 않음.</li>
       </ul>
     </div></div>
   </div></div>
@@ -180,13 +228,13 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
         <h3>MFM capacitor</h3>
         <ul>
           <li>HZO 9.7 nm(ALD) 위에 Ti 5 nm와 TiN 50 nm를 증착함.</li>
-          <li>N<sub>2</sub> 400 °C annealing, Ti층이 oxygen scavenging으로 강유전성을 유도함.</li>
+          <li>N<sub>2</sub> 400 °C annealing,<br>Ti층이 oxygen scavenging으로 강유전성을 유도함.</li>
         </ul>
       </div>
       <div class="sec" style="--i:2">
         <h3>TFT와 FeTFT</h3>
         <ul>
-          <li>ITZO channel 10 nm(RF magnetron sputtering), Al<sub>2</sub>O<sub>3</sub> gate oxide 50 nm(ALD).</li>
+          <li>ITZO channel 10 nm(RF magnetron sputtering),<br>Al<sub>2</sub>O<sub>3</sub> gate oxide 50 nm(ALD).</li>
           <li>Al source·drain 50 nm, 300 °C annealing.</li>
           <li>FeTFT는 MFM 하부 전극을 TFT gate에 연결함.</li>
         </ul>
@@ -194,7 +242,7 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:3">
         <h3>시뮬레이션</h3>
         <ul>
-          <li>NeuroSim+ MLP(400-100-10)로 MNIST를 250 epoch 학습해 정확도를 계산함.</li>
+          <li>NeuroSim+ MLP(400-100-10)로 MNIST를<br>250 epoch 학습해 정확도를 계산함.</li>
         </ul>
       </div>
     </div>
@@ -208,8 +256,8 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:1">
         <h3>MFM capacitor</h3>
         <ul>
-          <li>±3 V에서 P<sub>r</sub> 8.0/−8.7 µC/cm<sup>2</sup>, V<sub>c</sub> 0.83/−0.60 V.</li>
-          <li>Sweep 범위에 따라 loop가 달라짐: coercive field가 다른 domain이 섞여 있음.</li>
+          <li>±3 V에서 P<sub>r</sub> 8.0/−8.7 µC/cm<sup>2</sup>,<br>V<sub>c</sub> 0.83/−0.60 V.</li>
+          <li>Sweep 범위에 따라 loop가 달라짐:<br>coercive field가 다른 domain이 섞여 있음.</li>
         </ul>
       </div>
     </div>
@@ -227,7 +275,7 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:5">
         <h3>FeTFT</h3>
         <ul>
-          <li>I<sub>on/off</sub> 4.8×10<sup>5</sup>, memory window 1 V(counterclockwise).</li>
+          <li>I<sub>on/off</sub> 4.8×10<sup>5</sup>,<br>memory window 1 V(counterclockwise).</li>
           <li>Gate 전압 범위에 따라 conductance가 달라짐: 분극으로 conductance 조절 가능.</li>
         </ul>
       </div>
@@ -244,22 +292,22 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:1">
         <h3>조건</h3>
         <ul>
-          <li>Potentiation·depression 각 64 pulse(폭 20 ms, 간격 50 ms), pulse 사이에 V<sub>DS</sub> 0.5 V로 읽음.</li>
-          <li>IPP는 +2 V / −1 V 고정, ISPP는 1→2.89 V, −0.03→−1.92 V(30 mV step).</li>
+          <li>Potentiation·depression 각 64 pulse(20 ms, 간격 50 ms).</li>
+          <li>IPP +2 / −1 V 고정, ISPP 1→2.89 V, −0.03→−1.92 V(30 mV step).</li>
         </ul>
       </div>
       <div class="sec" style="--i:2">
         <h3>L-ISPP</h3>
         <ul>
-          <li>V<sub>c</sub>가 높은 domain은 높은 전압이 필요함. ISPP는 높은 전압이 모자라고 IPP는 처음부터 과하므로, ISPP 중간 구간을 끌어올린 L-ISPP를 씀.</li>
+          <li>ISPP는 고전압이 모자라고 IPP는 처음부터 과해서, ISPP 중간 구간을 끌어올림.</li>
         </ul>
         <div class="eq">
           <p>$V_{\mathrm{p}} = 4\log(0.4\,n_{\mathrm{p}} + 12.5) - 3.45$ <span class="cite">식 2, 0.99–2.87 V</span></p>
           <p>$V_{\mathrm{d}} = -4\log(0.4\,n_{\mathrm{d}} + 12.5) + 4.42$ <span class="cite">식 3, −0.02 – −1.90 V</span></p>
         </div>
         <ul>
-          <li>식은 Kim et al.[48]. Linearity parameter를 1보다 크게 두고, ISPP보다 dynamic range가 크도록 계수를 고름(추가 탐색 안 함).</li>
-          <li>평균 전압은 IPP 2/−1 V, ISPP 1.95/−0.98 V, L-ISPP 2.10/−1.13 V로 비슷함.</li>
+          <li>식은 Kim et al.[48], ISPP보다 dynamic range가 크도록 계수를 고름.</li>
+          <li>평균 전압은 세 program 모두 약 2 / −1 V로 비슷함.</li>
         </ul>
       </div>
     </div>
@@ -289,9 +337,9 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:3">
         <h3>결과</h3>
         <ul>
-          <li>Dynamic range는 L-ISPP > ISPP > IPP, linearity는 ISPP > L-ISPP > IPP.</li>
-          <li>ISPP·L-ISPP의 energy는 IPP의 59.3%·74.0%로, 평균 전압이 비슷해도 pulse 모양만으로 줄어듦.</li>
-          <li>전압을 올리면 dynamic range와 energy가 함께 커지는 trade-off 관계임.</li>
+          <li>Dynamic range는 L-ISPP > ISPP > IPP,<br>linearity는 ISPP > L-ISPP > IPP.</li>
+          <li>ISPP·L-ISPP의 energy는 IPP의 59.3%·74.0%로,<br>평균 전압이 비슷해도 pulse 모양만으로 줄어듦.</li>
+          <li>전압을 올리면 dynamic range와 energy가 함께 커지는 trade-off임.</li>
         </ul>
       </div>
     </div>
@@ -313,9 +361,9 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <div class="sec" style="--i:2">
         <h3>Pulse program별 차이</h3>
         <ul>
-          <li>IPP는 초반에 분극이 거의 다 switching되어 전력을 낭비함. L-ISPP는 초반 switching을 적당히 해 효율과 linearity가 나음.</li>
-          <li>L-ISPP는 ISPP보다 linearity가 나쁘지만 더 많은 domain을 switching해 dynamic range와 정확도가 높음. Linearity가 보장되면 정확도는 dynamic range가 좌우함.</li>
-          <li>L-ISPP는 ISPP보다 energy를 더 쓰지만 IPP보다 효율적이고, 정확도가 중요한 응용에 유리함.</li>
+          <li>IPP는 초반에 분극이 거의 다 switching되어 전력을 낭비함.</li>
+          <li>L-ISPP는 linearity가 ISPP보다 나쁘지만 dynamic range가 커서 정확도가 높음.<br>Linearity가 보장되면 정확도는 dynamic range가 좌우함.</li>
+          <li>L-ISPP는 ISPP보다 energy를 더 쓰지만 IPP보다 효율적임.</li>
         </ul>
       </div>
     </div>
@@ -328,11 +376,11 @@ button.nav:hover,button.nav:focus-visible{color:var(--main)}
       <ul>
         <li>HZO/ITZO FeTFT에서 세 pulse program의 long-term plasticity를 비교함.</li>
       </ul>
-      <table>
-        <tr><td>Dynamic range</td><td>L-ISPP &gt; ISPP &gt; IPP</td></tr>
-        <tr><td>Linearity</td><td>ISPP &gt; L-ISPP &gt; IPP</td></tr>
-        <tr><td>학습 정확도</td><td>L-ISPP &gt; ISPP &gt; IPP</td></tr>
-        <tr><td>Programming energy</td><td>ISPP &lt; L-ISPP &lt; IPP</td></tr>
+      <table class="rank">
+        <tr><td>Dynamic range</td><td>L-ISPP</td><td class="op">&gt;</td><td>ISPP</td><td class="op">&gt;</td><td>IPP</td></tr>
+        <tr><td>Linearity</td><td>ISPP</td><td class="op">&gt;</td><td>L-ISPP</td><td class="op">&gt;</td><td>IPP</td></tr>
+        <tr><td>학습 정확도</td><td>L-ISPP</td><td class="op">&gt;</td><td>ISPP</td><td class="op">&gt;</td><td>IPP</td></tr>
+        <tr><td>Programming energy</td><td>ISPP</td><td class="op">&lt;</td><td>L-ISPP</td><td class="op">&lt;</td><td>IPP</td></tr>
       </table>
       <ul class="after">
         <li>L-ISPP는 linearity를 조금 잃는 대신 dynamic range로 정확도를 높이고, IPP보다 energy를 줄임.</li>
